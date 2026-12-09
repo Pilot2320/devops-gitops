@@ -1,0 +1,1 @@
+repoURL: https://github.com/Pilot2320/devops-gitops.git, path: k8s, namespace: devops-demo, prune: false, selfHeal: true
