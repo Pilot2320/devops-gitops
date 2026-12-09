@@ -1,18 +1,1 @@
-apiVersion: argoproj.io/v1alpha1
-kind: Application
-metadata:
-  name: demo-web
-  namespace: argocd
-spec:
-  project: default
-  source:
-    repoURL: https://github.com/Pilot2320/devops-gitops.git
-    targetRevision: main
-    path: k8s
-  destination:
-    server: https://kubernetes.default.svc
-    namespace: devops-demo
-  syncPolicy:
-    automated:
-      prune: false
-      selfHeal: true
+repoURL: https://github.com/Pilot2320/devops-gitops.git, path: k8s, namespace: devops-demo, prune: false, selfHeal: true
